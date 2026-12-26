@@ -1,0 +1,17 @@
+{
+ "sample": true,
+ "updated": "2026-12-26T00:00:00+00:00",
+ "note": "SAMPLE DATA. Placeholder until the news-feed GitHub Actions workflow runs and replaces this file with real headlines.",
+ "tabs": {
+  "headlines": [
+   {"title": "Sample headline: the live feed has not run yet", "link": "https://www.bbc.co.uk/news", "source": "BBC News", "published": "2026-12-26T00:00:00+00:00", "summary": "This is placeholder text. Real headlines appear after the scheduled workflow fetches the RSS feeds.", "image": null},
+   {"title": "Sample headline: NPR news", "link": "https://www.npr.org/sections/news/", "source": "NPR", "published": "2026-12-25T22:00:00+00:00", "summary": "Placeholder article for layout testing.", "image": null}
+  ],
+  "us": [
+   {"title": "Sample US story", "link": "https://www.npr.org/sections/national/", "source": "NPR National", "published": "2026-12-25T20:00:00+00:00", "summary": "Placeholder article for layout testing.", "image": null}
+  ],
+  "world": [
+   {"title": "Sample world story", "link": "https://www.bbc.co.uk/news/world", "source": "BBC World", "published": "2026-12-25T18:00:00+00:00", "summary": "Placeholder article for layout testing.", "image": null}
+  ]
+ }
+}
