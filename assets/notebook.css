@@ -1,0 +1,20 @@
+/* Notebook exports: Jupyter (body.jp-Notebook) and R Markdown (.main-container) */
+body{margin:0!important;padding:0!important;background:#f5f6f5!important;overflow-x:hidden}
+body.jp-Notebook>main,body>.main-container{display:block;box-sizing:border-box;width:min(1100px,100% - 32px)!important;max-width:none!important;margin:28px auto 64px!important;padding:30px!important;background:#fff;border-radius:28px;overflow-x:auto}
+body>.main-container{color:#0c1512;font:400 17px/1.55 Instrument,system-ui,sans-serif}
+body>.main-container #header{display:none}
+.main-container pre{border:0;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.5;background:#f5f6f5;color:#26312c;overflow-x:auto;white-space:pre;word-break:normal}
+.main-container pre code{white-space:pre;background:none}
+.main-container pre:not([class]){background:none;border-left:3px solid #dcf5e6;border-radius:0}
+.main-container img:not(.modebar img){max-width:100%;height:auto;border-radius:12px}
+.main-container .html-widget{max-width:none;margin:14px 0}
+.main-container h1,.main-container h2,.main-container h3{font-family:Bricolage,sans-serif;font-weight:700;letter-spacing:-.018em}
+.main-container .pagedtable-wrapper{border:1px solid #e2e6e3;border-radius:14px}
+body.jp-Notebook [data-mime-type="application/vnd.jupyter.stderr"]{background:#f5f6f5!important;color:#5b6561}
+.nb-tools{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:28px 16px 0;font:500 16px Instrument,system-ui,sans-serif}
+.nb-tools button{min-height:46px;padding:0 22px;border:0;border-radius:99px;background:#fff;color:#0c1512;font:inherit;cursor:pointer}
+.nb-tools button:hover{background:#e2e6e3}.nb-tools button:focus-visible{outline:3px solid #168a55;outline-offset:3px}
+.nb-hide-setup .nb-setup,.nb-hide-code .nb-code{display:none!important}
+@media(max-width:700px){body.jp-Notebook>main,body>.main-container{padding:18px 14px!important;border-radius:20px}.jp-InputPrompt,.jp-OutputPrompt{display:none!important}}
+.main-container .code-folding-btn:not(.dropdown-toggle){display:none}
+.main-container .pagedtable td{overflow-wrap:anywhere}
