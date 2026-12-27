@@ -38,6 +38,10 @@ jobs:
           SP500_DATA_DIR: demos/sp500/data
           ACCEPT_CHANGES: ${{ inputs.accept_changes && '--accept-changes' || '' }}
         run: python tools/sp500/scripts/fetch_data.py $ACCEPT_CHANGES
+      - name: Summarize for the homepage
+        env:
+          SP500_DATA_DIR: demos/sp500/data
+        run: python tools/sp500/scripts/summarize.py
       - name: Commit new data
         run: |
           git config user.name "github-actions[bot]"
