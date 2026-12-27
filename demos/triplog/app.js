@@ -46,14 +46,14 @@
   const layer = L.layerGroup().addTo(map);
   let draft = null, markers = {};
   const pin = (label, c, cls) => {
-    // A wooden clothespin. The hole between its jaws sits exactly on the coordinates.
+    // A round push pin. The tip of the needle sits exactly on the coordinates.
     const e = node("div", null, "pin " + (cls || "")); e.style.setProperty("--c", c);
-    e.innerHTML = '<svg viewBox="0 0 44 80" aria-hidden="true">'
-      + '<path class="wood" d="M7 5Q7 2 10 2H15Q18 2 18.4 5L21.5 38V64A5 5 0 0 0 21.5 74V78H16Q12.5 78 12 74L10.5 46Z"/>'
-      + '<path class="wood b" d="M37 5Q37 2 34 2H29Q26 2 25.6 5L22.5 38V64A5 5 0 0 1 22.5 74V78H28Q31.5 78 32 74L33.5 46Z"/>'
-      + '<path class="wire" d="M9 50H35M10 54H34"/><circle class="tag" cx="22" cy="35" r="14"/></svg>';
+    e.innerHTML = '<svg viewBox="0 0 40 60" aria-hidden="true">'
+      + '<ellipse class="shade" cx="24" cy="57" rx="8" ry="2.4"/><path class="needle" d="M18 32H22L20.6 57L20 58.5L19.4 57Z"/>'
+      + '<circle class="head" cx="20" cy="19" r="17"/><path class="rim" d="M6.5 25A15 15 0 0 0 33.5 25A17 17 0 0 1 6.5 25Z"/>'
+      + '<ellipse class="shine" cx="13.5" cy="9.5" rx="5" ry="2.8" transform="rotate(-35 13.5 9.5)"/></svg>';
     e.append(node("b", label));
-    return L.divIcon({ html: e.outerHTML, className: "", iconSize: [44, 80], iconAnchor: [22, 69] });
+    return L.divIcon({ html: e.outerHTML, className: "", iconSize: [40, 60], iconAnchor: [20, 58] });
   };
   function place(lat, lng, zoom) {
     const at = [lat, lng];
@@ -75,7 +75,7 @@
   function fit() {
     const s = trip().stops;
     if (s.length === 1) map.setView([s[0].lat, s[0].lng], 14);
-    else if (s.length) map.fitBounds(s.map((p) => [p.lat, p.lng]), { paddingTopLeft: [50, 95], paddingBottomRight: [50, 40], maxZoom: 16 });
+    else if (s.length) map.fitBounds(s.map((p) => [p.lat, p.lng]), { paddingTopLeft: [50, 80], paddingBottomRight: [50, 40], maxZoom: 16 });
   }
 
   /* ---------- drawing ---------- */
@@ -85,7 +85,7 @@
     const t = trip(), stops = Geo.inOrder(t.stops), list = $("stops");
     $("trip").replaceChildren(...data.trips.map((x) => { const o = node("option", x.name); o.value = x.id; o.selected = x.id === t.id; return o; }));
     layer.clearLayers(); markers = {}; list.replaceChildren();
-    if (stops.length > 1) L.polyline(stops.map((s) => [s.lat, s.lng]), { color: "#0c1512", weight: 3, opacity: 0.75, lineCap: "round" }).addTo(layer);
+    if (stops.length > 1) L.polyline(stops.map((s) => [s.lat, s.lng]), { color: "#0c1512", weight: 3, opacity: 0.65, dashArray: "2 8", lineCap: "round" }).addTo(layer);
     stops.forEach((s, i) => {
       const pop = node("div"); pop.append(node("strong", s.name), node("div", when(s)), node("div", Geo.show(s.lat, s.lng)));
       markers[s.id] = L.marker([s.lat, s.lng], { icon: pin(i + 1, color(s)), title: s.name, alt: `Stop ${i + 1}: ${s.name}` }).bindPopup(pop).addTo(layer);

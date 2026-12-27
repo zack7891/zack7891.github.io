@@ -30,10 +30,10 @@ textarea{resize:vertical;display:block}
 .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .acts button,.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;background:#f1f3f1;color:inherit;font-size:.95rem;font-weight:500;text-decoration:none}
 .leg{grid-column:2;margin-top:10px!important;font-size:.9rem!important}
-.pin{position:relative;width:44px;height:80px;transform-origin:50% 86%;transition:transform .2s;filter:drop-shadow(0 3px 4px rgba(12,21,18,.4))}
+.pin{position:relative;width:40px;height:60px;transform-origin:50% 97%;transition:transform .2s}
 .pin:hover{transform:rotate(-6deg)}
-.pin svg{display:block;width:44px;height:80px}.pin .wood{fill:#e9bd80;stroke:#7a4d1c;stroke-width:1.5;stroke-linejoin:round}.pin .wood.b{fill:#d9a562}.pin .wire{fill:none;stroke:#59636a;stroke-width:2.5;stroke-linecap:round}.pin .tag{fill:var(--c);stroke:#fff;stroke-width:2.5}
-.pin b{position:absolute;left:0;right:0;top:21px;height:28px;display:grid;place-content:center;color:#fff;font:600 15px Instrument,sans-serif}
+.pin svg{display:block;width:40px;height:60px;overflow:visible}.pin .head{fill:var(--c);stroke:#fff;stroke-width:2}.pin .rim{fill:#000;opacity:.2}.pin .shine{fill:#fff;opacity:.55}.pin .needle{fill:#8b959b;stroke:#4c565c;stroke-width:.8;stroke-linejoin:round}.pin .shade{fill:#0c1512;opacity:.25}
+.pin b{position:absolute;left:0;right:0;top:5px;height:28px;display:grid;place-content:center;color:#fff;font:600 16px Instrument,sans-serif}
 .pin.draft{animation:sway 1.4s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
 .leaflet-container{font:inherit}.leaflet-control-attribution{font-size:12px;border-radius:10px 0 0 0;padding:3px 14px 3px 8px!important}.leaflet-popup-content{font-size:16px;margin:14px 18px}.leaflet-popup-content-wrapper{border-radius:16px}
