@@ -37,6 +37,7 @@ textarea{resize:vertical;display:block}
 .pin.draft{animation:sway 1.4s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
 .leaflet-container{font:inherit}.leaflet-control-attribution{font-size:12px;border-radius:10px 0 0 0;padding:3px 14px 3px 8px!important}.leaflet-popup-content{font-size:16px;margin:14px 18px}.leaflet-popup-content-wrapper{border-radius:16px}
+.toast button{color:#0c1512!important}
 .toast{position:fixed;z-index:2000;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;max-width:calc(100% - 32px);padding:10px 12px 10px 22px;border-radius:99px;background:#0c1512;color:#fff;box-shadow:0 10px 34px rgba(12,21,18,.35)}
 @media(max-width:940px){
   .app{grid-template-columns:minmax(0,1fr);margin-top:16px;gap:14px}

@@ -1,0 +1,55 @@
+name: Update PlantTracking demo
+
+# Rebuilds the TypeScript app from its own repository and publishes it if it changed.
+on:
+  schedule:
+    - cron: "41 9 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/planttracking.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: planttracking
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+      - uses: actions/checkout@v4
+        with:
+          repository: zack7891/PlantTracking
+          path: app
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check, test and build
+        working-directory: app/web
+        run: |
+          npm ci --ignore-scripts
+          npm run check
+          npm test
+          npm run build
+      - name: Commit if changed
+        run: |
+          rm -rf site/demos/planttracking
+          mkdir -p site/demos/planttracking
+          cp -r app/web/index.html app/web/style.css app/web/dist site/demos/planttracking/
+          cd site
+          git add demos/planttracking
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898269+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update PlantTracking demo"
+          for i in 1 2 3; do
+            git pull --rebase origin master && git push origin HEAD:master && exit 0
+            sleep 5
+          done
+          exit 1
