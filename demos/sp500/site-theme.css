@@ -1,0 +1,14 @@
+:root{color-scheme:light;--page:#f5f6f5;--surface:#fff;--text:#0c1512;--muted:#5b6561;--line:#d9dfdb;--grid:#eaedeb;--accent:#0f7044;--up:#168a55;--down:#e2673f;--stock:#168a55;--index:#6c5bd4;--caution-bg:#ffefdc;--caution-line:#ffefdc}
+body{max-width:none;padding:0;font:400 17px/1.5 Instrument,system-ui,sans-serif}
+.zb-hero .asof{margin-top:14px;font-size:15px}
+.page{box-sizing:border-box;width:min(1240px,100% - 32px);margin:0 auto;padding:28px 0 56px}
+.caveats,.warning{border-left:0;border-radius:20px;padding:18px 24px}.caveats{margin:0 0 24px}
+.controls{background:var(--surface);border-radius:28px;padding:26px 28px}
+button,input,select{min-height:46px;padding:6px 14px;border-radius:14px}
+.presets button:first-of-type{border-radius:99px 0 0 99px;padding-left:20px}.presets button:last-of-type{border-radius:0 99px 99px 0;padding-right:20px}
+#export,#close{border-radius:99px;padding:0 22px;font-weight:500;white-space:nowrap}
+.headline strong{font:700 clamp(3rem,9vw,5rem)/1 Bricolage,sans-serif;letter-spacing:-.025em}
+.summary{text-align:center;margin:48px 0 36px}
+.table-wrap{border:0;border-radius:24px}table{font-size:.94rem}th,td,#results thead button{padding:12px 16px}
+dialog{border:0;border-radius:28px;padding:28px}h2{font:700 1.7rem/1.15 Bricolage,sans-serif;letter-spacing:-.018em}
+@media(max-width:560px){.controls{padding:20px 16px;border-radius:22px}.presets button:nth-of-type(n){padding:0 4px}dialog{padding:18px}}

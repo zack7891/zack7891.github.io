@@ -86,9 +86,14 @@ h1{font-size:clamp(2.7rem,9.2vw,7.4rem);line-height:1;margin:10px 0 30px;letter-
 .sub{color:var(--ink)!important;margin-top:4px!important}
 .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .skill{border-radius:28px;padding:30px 26px 34px}.skill p{margin-top:12px;color:#45504b}
-.last{padding-top:0}
-.edu li{display:grid;grid-template-columns:1.4fr 1fr 13em;gap:20px;align-items:baseline;padding:24px 4px;border-top:1px solid var(--line)}
-.edu li:last-child{border-bottom:1px solid var(--line)}.edu span{color:var(--mute)}.edu .yr{text-align:right}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.edu li{align-items:center;text-align:center}.edu h3{text-wrap:balance}
+.cap{display:grid;place-content:center;width:76px;height:76px;border-radius:50%;margin-bottom:22px}
+.edu .yr{margin-top:auto;padding-top:18px;font-weight:500}
+.tick{overflow:hidden;padding:64px 0;background:#fff}.tick .track{animation-duration:55s}
+.tick span{padding:14px 28px;border-radius:99px;font-size:1.15rem;font-weight:500;white-space:nowrap}
+.float{position:fixed;right:22px;bottom:22px;z-index:9;display:grid;place-content:center;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.25),0 8px 24px rgba(12,21,18,.22);transition:opacity .2s}
+.float.off{opacity:0;pointer-events:none}
 
 footer{background:var(--ink);color:#fff;text-align:center;border-radius:40px 40px 0 0;padding:110px 20px 36px}
 footer p{color:#c3cec8;margin:16px 0 36px;font-size:1.1rem}
@@ -107,12 +112,12 @@ footer small{display:block;margin-top:90px;color:#a3b0a9;font-size:.93rem}
   .steps li{display:block}.steps svg{max-width:340px;margin-inline:auto}
 }
 @media(max-width:700px){
-  section{padding:80px 0}.last{padding-top:0}
+  section{padding:80px 0}
   .hero{padding:0}.hero{min-height:calc(100svh - 72px)}
   .grid,.lead,.skills{grid-template-columns:1fr}.lead{gap:26px}
   .card{padding:26px 24px;border-radius:24px}.stat{padding:24px}
   .filters button{padding:0 17px}.maps{margin-top:64px}.maps img{height:180px}
-  .edu li{grid-template-columns:1fr;gap:2px}.edu .yr{text-align:left}
+  .edu{grid-template-columns:1fr}.tick{padding:44px 0}
   .bars i{padding:0 1px}.bars i::before{border-radius:3px 3px 0 0}
   footer{padding-top:84px;border-radius:32px 32px 0 0}
 }

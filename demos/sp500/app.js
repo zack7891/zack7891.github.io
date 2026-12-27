@@ -284,7 +284,7 @@
         [[signed(p.excess), "excess"], [pct(p.stock), r.stock.ticker], [pct(p.index), "index"]]));
       f.root.append(hit);
     });
-    $("bars-note").textContent = "Blue: beat the index. Red: trailed it." + (r.calendar.some((p) => !p.complete) ? " Paler bars are part years and do not count toward the calendar-year hit rate." : "");
+    $("bars-note").textContent = "Green: beat the index. Orange: trailed it." + (r.calendar.some((p) => !p.complete) ? " Paler bars are part years and do not count toward the calendar-year hit rate." : "");
   }
 
   function drawGrowth(r) {

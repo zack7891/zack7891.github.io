@@ -1,8 +1,10 @@
+<!doctype html>
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-	<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArcGIS Mapping Portfolio | Zachary Baker</title>
+<link rel="stylesheet" href="/assets/site.css">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-86HNEGBVEL"></script>
     <script>
@@ -12,26 +14,31 @@
 
     gtag('config', 'G-86HNEGBVEL');
     </script>
+<style>
+body{margin:0;background:#f5f6f5;color:#0c1512;font:400 17px/1.5 Instrument,system-ui,sans-serif}
+main{columns:2;column-gap:20px;width:min(1180px,100% - 32px);margin:36px auto 64px}
+figure{break-inside:avoid;margin:0 0 20px;background:#fff;border-radius:28px;padding:16px 16px 20px}
+img{display:block;width:100%;height:auto;border-radius:16px}figcaption{padding:14px 8px 0;font-weight:600}
+a:focus-visible{outline:3px solid #168a55;outline-offset:3px}
+@media(max-width:700px){main{columns:1}figure{border-radius:22px;padding:12px 12px 16px}}
+</style>
 </head>
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-    <ul>
-        <li class="nav-item active">
-            <a class="nav-link" href="https://zack7891.github.io/">Home</a>
-        </li>
-</nav>
-
-
-<div class="container">
-    <img src="Content/abd.jpg" class="img-fluid" />
-    <img src="Content\aggregate_count_of_burglaries_map.jpg" class="img-fluid" />
-    <img src="Content/assault.jpg" class="img-fluid" />
-    <img src="Content/burgaries_spaitial_map.jpg" class="img-fluid" />
-    <img src="Content/Cincinnati_Burg_Map.jpg" class="img-fluid" />
-    <img src="Content/Cincinnati_Burg_Rob_Map.jpg" class="img-fluid" />
-    <img src="Content/flmapLab1_Baker.jpg" class="img-fluid" />
-    <img src="Content/flmapLab1_Least_Baker.jpg" class="img-fluid" />
-    <img src="Content/flmapLab1_Most_Baker.jpg" class="img-fluid" />
-    <img src="Content/Map1_Lab3_Miami_Baker.jpg" class="img-fluid" />
-    <img src="Content/Map2_Lab3_Miami_Baker.jpg" class="img-fluid" />
-    <img src="Content/robbaries_spaitial_map.jpg" class="img-fluid" />
-</div>
+<body>
+<header class="zb-top"><a class="zb-brand" href="/">Zachary Baker</a><nav class="zb-nav" aria-label="Site"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#skills">Skills</a><a href="/#contact">Contact</a></nav><a class="zb-code" href="https://github.com/zack7891/" target="_blank" rel="noopener">GitHub</a></header><div class="zb-hero"><span class="zb-tag zb-mint">Geospatial</span><h1>ArcGIS Mapping Portfolio</h1><p class="zb-lede">Crime and geographic patterns across Cincinnati, Miami-Dade and Florida. Tap a map to see it full size.</p></div>
+<main>
+<figure><a href="Content/Cincinnati_Burg_Map.jpg"><img src="Content/Cincinnati_Burg_Map.jpg" alt="Burglaries in Cincinnati" width="1123" height="794" loading="lazy"></a><figcaption>Burglaries in Cincinnati</figcaption></figure>
+<figure><a href="Content/Cincinnati_Burg_Rob_Map.jpg"><img src="Content/Cincinnati_Burg_Rob_Map.jpg" alt="Burglary and robbery in Cincinnati" width="1123" height="794" loading="lazy"></a><figcaption>Burglary and robbery in Cincinnati</figcaption></figure>
+<figure><a href="Content/robbaries_spaitial_map.jpg"><img src="Content/robbaries_spaitial_map.jpg" alt="Where robberies cluster" width="794" height="1123" loading="lazy"></a><figcaption>Where robberies cluster</figcaption></figure>
+<figure><a href="Content/burgaries_spaitial_map.jpg"><img src="Content/burgaries_spaitial_map.jpg" alt="Where burglaries cluster" width="794" height="1123" loading="lazy"></a><figcaption>Where burglaries cluster</figcaption></figure>
+<figure><a href="Content/assault.jpg"><img src="Content/assault.jpg" alt="Assaults in Cincinnati" width="1123" height="794" loading="lazy"></a><figcaption>Assaults in Cincinnati</figcaption></figure>
+<figure><a href="Content/aggregate_count_of_burglaries_map.jpg"><img src="Content/aggregate_count_of_burglaries_map.jpg" alt="Burglary counts by neighborhood" width="1123" height="794" loading="lazy"></a><figcaption>Burglary counts by neighborhood</figcaption></figure>
+<figure><a href="Content/abd.jpg"><img src="Content/abd.jpg" alt="Abductions in Cincinnati" width="1123" height="794" loading="lazy"></a><figcaption>Abductions in Cincinnati</figcaption></figure>
+<figure><a href="Content/Map1_Lab3_Miami_Baker.jpg"><img src="Content/Map1_Lab3_Miami_Baker.jpg" alt="Miami-Dade crime total" width="794" height="1123" loading="lazy"></a><figcaption>Miami-Dade crime total</figcaption></figure>
+<figure><a href="Content/Map2_Lab3_Miami_Baker.jpg"><img src="Content/Map2_Lab3_Miami_Baker.jpg" alt="Miami-Dade crime by block group" width="794" height="1123" loading="lazy"></a><figcaption>Miami-Dade crime by block group</figcaption></figure>
+<figure><a href="Content/flmapLab1_Baker.jpg"><img src="Content/flmapLab1_Baker.jpg" alt="Florida counties" width="1123" height="794" loading="lazy"></a><figcaption>Florida counties</figcaption></figure>
+<figure><a href="Content/flmapLab1_Most_Baker.jpg"><img src="Content/flmapLab1_Most_Baker.jpg" alt="Florida's most populous counties, highlighted" width="1123" height="794" loading="lazy"></a><figcaption>Florida's most populous counties, highlighted</figcaption></figure>
+<figure><a href="Content/flmapLab1_Least_Baker.jpg"><img src="Content/flmapLab1_Least_Baker.jpg" alt="Florida's least populous counties, highlighted" width="1123" height="794" loading="lazy"></a><figcaption>Florida's least populous counties, highlighted</figcaption></figure>
+</main>
+<div class="zb-foot"><a href="/#projects">See all projects</a><a href="mailto:zchrybkr@gmail.com">Email me</a></div>
+</body>
+</html>

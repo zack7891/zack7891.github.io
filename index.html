@@ -40,7 +40,7 @@
         <p class="lede">Most of these run right here in your browser.</p>
         <div class="filters" role="group" aria-label="Filter projects"><button type="button" data-k="all" aria-pressed="true">All</button><button type="button" data-k="finance" aria-pressed="false">Finance</button><button type="button" data-k="data" aria-pressed="false">Data science</button><button type="button" data-k="maps" aria-pressed="false">Maps</button><button type="button" data-k="apps" aria-pressed="false">Apps and web</button></div>
         <div class="grid" id="grid">
-        <article class="card lead" data-f="finance data"><div><span class="tag">Investing</span><h3>Which stocks beat the S&amp;P&nbsp;500?</h3><p>Pick a period and see which of today's S&amp;P 500 companies returned more than the index, by how much, and in how many years. Prices refresh every weekday.</p><p class="tools">JavaScript · Python · GitHub Actions</p><p class="links"><a class="go" href="/demos/sp500/" aria-label="Open the screener: Which stocks beat the S&amp;P&nbsp;500?">Open the screener</a></p></div>
+        <article class="card lead" data-f="finance data"><div><span class="tag">Investing</span><h3>Which stocks beat the S&amp;P&nbsp;500?</h3><p>Pick a period and see which of today's S&amp;P 500 companies returned more than the index, by how much, and in how many years. Prices refresh every weekday.</p><p class="tools">JavaScript · Python · GitHub Actions</p><p class="links"><a class="go" href="/demos/sp500/" aria-label="Open live demo: Which stocks beat the S&amp;P&nbsp;500?">Open live demo</a><a class="alt" href="https://github.com/zack7891/SP500-Stock-Trend-Project" target="_blank" rel="noopener" aria-label="Code: Which stocks beat the S&amp;P&nbsp;500?">Code</a></p></div>
         <div class="stat" id="stat" hidden><strong id="stat-n"></strong><span id="stat-t"></span><i class="meter"><i id="meter"></i></i><small>Today's members only, so past losers are missing. Not investment advice.</small></div></article>
         <article class="card" data-f="finance data"><span class="tag">Financial data</span><h3>Federal Election Contributions</h3><p>Combined candidate finance records with 2020 federal election results, then compared receipts and contributions across <b>states, parties and offices</b>.</p><p class="tools">R · tidyverse · ggplot2 · Plotly</p><p class="links"><a class="go" href="https://zack7891.github.io/FEC_Analysis/" target="_blank" rel="noopener" aria-label="View the analysis: Federal Election Contributions">View the analysis</a></p></article>
         <article class="card" data-f="maps"><span class="tag">Geospatial</span><h3>ArcGIS Mapping Portfolio</h3><p>Thematic maps of <b>burglary, robbery and assault</b>, plus other geographic patterns across several study areas.</p><p class="tools">ArcGIS · spatial analysis · thematic mapping</p><p class="links"><a class="go" href="/Pages/gis.html" aria-label="View the maps: ArcGIS Mapping Portfolio">View the maps</a></p></article>
@@ -85,13 +85,14 @@
       </div>
     </section>
 
-    <section class="last" id="education">
+    <section class="grey" id="education">
       <div class="wrap">
         <h2>Education</h2>
         <p class="lede">Economics first, then accounting.</p>
-        <ul class="edu"><li><h3>Western Governors University</h3><span>B.S. Accounting</span><span class="yr">Expected December 2026</span></li><li><h3>University of South Florida</h3><span>B.A. Economics</span><span class="yr">2020</span></li><li><h3>Santa Fe College</h3><span>Associate of Arts</span><span class="yr">2020</span></li></ul>
+        <ul class="edu"><li class="card"><span class="cap peach"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7Z"/><path d="M8 15.5V23c4 3.4 12 3.4 16 0v-7.500M30 12v8"/></svg></span><h3>Western Governors University</h3><p>B.S. Accounting</p><span class="yr">Expected December 2026</span></li><li class="card"><span class="cap lav"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7Z"/><path d="M8 15.5V23c4 3.4 12 3.4 16 0v-7.500M30 12v8"/></svg></span><h3>University of South Florida</h3><p>B.A. Economics</p><span class="yr">2020</span></li><li class="card"><span class="cap mint"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 12 16 5l14 7-14 7Z"/><path d="M8 15.5V23c4 3.4 12 3.4 16 0v-7.500M30 12v8"/></svg></span><h3>Santa Fe College</h3><p>Associate of Arts</p><span class="yr">2020</span></li></ul>
       </div>
     </section>
+    <div class="tick" aria-hidden="true"><div class="track"><div><span class="peach">Clean data</span><span class="lav">Reconciled records</span><span class="mint">Useful maps</span><span class="sky">Clear charts</span><span class="peach">Working code</span><span class="lav">Fewer surprises</span><span class="peach">Clean data</span><span class="lav">Reconciled records</span><span class="mint">Useful maps</span><span class="sky">Clear charts</span><span class="peach">Working code</span><span class="lav">Fewer surprises</span></div><div><span class="peach">Clean data</span><span class="lav">Reconciled records</span><span class="mint">Useful maps</span><span class="sky">Clear charts</span><span class="peach">Working code</span><span class="lav">Fewer surprises</span><span class="peach">Clean data</span><span class="lav">Reconciled records</span><span class="mint">Useful maps</span><span class="sky">Clear charts</span><span class="peach">Working code</span><span class="lav">Fewer surprises</span></div></div></div>
   </main>
 
   <footer id="contact">
@@ -104,6 +105,7 @@
     </div>
     <small>© 2026 Zachary Baker</small>
   </footer>
+  <a class="float" href="mailto:zchrybkr@gmail.com" aria-label="Email me"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 7 9 7 9-7"/></svg></a>
   <script src="/assets/home.js"></script>
 </body>
 </html>

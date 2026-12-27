@@ -16,6 +16,9 @@
   }), { rootMargin: "-45% 0px -54% 0px" });
   document.querySelectorAll("main section, footer").forEach((s) => spy.observe(s));
 
+  // The floating email button steps aside for the contact section
+  new IntersectionObserver(([s]) => document.querySelector(".float").classList.toggle("off", s.isIntersecting)).observe($("contact"));
+
   // Roles
   const roles = [...document.querySelectorAll(".roles button")];
   roles.forEach((b) => b.addEventListener("click", () => { press(roles, b); $("line").innerHTML = b.dataset.line; }));

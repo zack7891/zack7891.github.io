@@ -3,40 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NewsApp (web)</title>
+<title>News Reader | Zachary Baker</title>
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-:root{--bg:#f2f3f5;--card:#fff;--ink:#1b1e23;--muted:#666d78;--accent:#c62828}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{position:sticky;top:0;background:var(--accent);color:#fff;z-index:2;box-shadow:0 2px 6px #0003}
-h1{margin:0;padding:14px 16px 6px;font-size:1.25rem}
-nav{display:flex}
-nav button{flex:1;background:none;border:0;color:#fffc;font:600 .95rem inherit;padding:10px 4px;border-bottom:3px solid transparent;cursor:pointer}
-nav button[aria-selected=true]{color:#fff;border-bottom-color:#fff}
-main{max-width:760px;margin:0 auto;padding:12px}
-.card{display:flex;gap:12px;background:var(--card);border-radius:10px;padding:10px;margin-bottom:10px;text-decoration:none;color:inherit;box-shadow:0 1px 3px #0002}
-.card:hover{box-shadow:0 3px 10px #0003}
-.card img{width:110px;height:80px;object-fit:cover;border-radius:6px;flex:none;background:#ddd}
-.card h2{font-size:1rem;margin:0 0 4px;line-height:1.3}
-.meta{font-size:.8rem;color:var(--muted);margin-bottom:4px}
-.sum{font-size:.88rem;color:#333;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.status{text-align:center;color:var(--muted);padding:40px 10px}
-.banner{background:#fff3cd;border:1px solid #e0c36a;border-radius:8px;padding:8px 12px;font-size:.85rem;margin-bottom:10px}
-footer{text-align:center;font-size:.8rem;color:var(--muted);padding:16px}
-@media (max-width:420px){.card img{width:84px;height:64px}.sum{-webkit-line-clamp:2}}
+body{margin:0;font:400 17px/1.5 Instrument,system-ui,sans-serif;background:#f5f6f5;color:#0c1512}
+.zb-hero{padding-bottom:40px}
+.tabs{position:sticky;top:0;z-index:4;display:flex;justify-content:center;gap:8px;padding:14px;background:#f5f6f5}
+.tabs button{min-height:46px;padding:0 24px;border:0;border-radius:99px;background:#fff;color:inherit;font:500 1rem Instrument,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:#0c1512;color:#fff}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:min(1100px,100% - 32px);margin:14px auto 0}
+.card{display:flex;gap:18px;background:#fff;border-radius:24px;padding:20px;text-decoration:none;color:inherit}
+.card:hover h2{text-decoration:underline;text-underline-offset:3px}
+.card>div{min-width:0}.card img{width:120px;height:120px;object-fit:cover;border-radius:16px;flex:none;background:#e2e6e3}
+.card h2{font-size:1.1rem;font-weight:600;margin:0 0 6px;line-height:1.3}
+.meta{font-size:.9rem;color:#5b6561;margin-bottom:6px}
+.sum{font-size:.97rem;color:#45504b;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.status,.banner{grid-column:1/-1;text-align:center;color:#5b6561;padding:40px 10px}.banner{background:#ffefdc;border-radius:16px;padding:14px;color:inherit}
+#foot{text-align:center;font-size:.95rem;color:#5b6561;padding:32px 20px 56px}
+button:focus-visible,.card:focus-visible{outline:3px solid #168a55;outline-offset:3px}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:12px}.card{padding:16px;gap:14px}.card img{width:88px;height:88px}.sum{-webkit-line-clamp:2}}
 </style>
 </head>
 <body>
-<header>
-<h1>NewsApp</h1>
-<nav role="tablist">
+<header class="zb-top"><a class="zb-brand" href="/">Zachary Baker</a><nav class="zb-nav" aria-label="Site"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#skills">Skills</a><a href="/#contact">Contact</a></nav><a class="zb-code" href="https://github.com/zack7891/NewsApp" target="_blank" rel="noopener">Code</a></header><div class="zb-hero"><span class="zb-tag zb-sky">App</span><h1>News Reader</h1><p class="zb-lede">Fresh headlines from BBC News and NPR. The browser version of my C# news app.</p></div>
+<div class="tabs" role="tablist">
 <button role="tab" data-tab="headlines" aria-selected="true">Headlines</button>
 <button role="tab" data-tab="us" aria-selected="false">US</button>
 <button role="tab" data-tab="world" aria-selected="false">World</button>
-</nav>
-</header>
+</div>
 <main id="list"><p class="status">Loading headlines...</p></main>
 <footer id="foot">Headlines from public RSS feeds (BBC News, NPR). Tap a story to read it on the publisher's site.</footer>
+<div class="zb-foot"><a href="/#projects">See all projects</a><a href="mailto:zchrybkr@gmail.com">Email me</a></div>
 <script>
 (function(){
   var data=null, tab='headlines', list=document.getElementById('list');
@@ -62,8 +60,8 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:16px}
     list.innerHTML=h;
     if(data.updated)document.getElementById('foot').firstChild.nodeValue='Updated '+ago(data.updated)+'. Headlines from public RSS feeds (BBC News, NPR). Tap a story to read it on the publisher\'s site.';
   }
-  document.querySelectorAll('nav button').forEach(function(b){
-    b.onclick=function(){tab=b.dataset.tab;document.querySelectorAll('nav button').forEach(function(x){x.setAttribute('aria-selected',x===b);});if(data)render();scrollTo(0,0);};
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    b.onclick=function(){tab=b.dataset.tab;document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b);});if(data)render();};
   });
   fetch('feed.json?t='+Math.floor(Date.now()/600000)).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
     .then(function(j){data=j;render();})

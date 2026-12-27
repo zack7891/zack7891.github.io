@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Which S&amp;P 500 stocks beat the S&amp;P 500?</title>
+  <title>Which stocks beat the S&amp;P 500? | Zachary Baker</title>
   <meta name="description" content="See which current S&amp;P 500 members beat the index, and how consistently, over a period you choose.">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="site-theme.css">
 </head>
 <body>
-  <header>
-    <h1>Which S&amp;P 500 stocks beat the S&amp;P 500?</h1>
-    <p class="intro">Pick a period. See which of today's members returned more than the index, and in how many years they did it. Dividends and splits are included.</p>
-    <p id="asof" class="asof">Loading data…</p>
-  </header>
+<header class="zb-top"><a class="zb-brand" href="/">Zachary Baker</a><nav class="zb-nav" aria-label="Site"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#skills">Skills</a><a href="/#contact">Contact</a></nav><a class="zb-code" href="https://github.com/zack7891/SP500-Stock-Trend-Project" target="_blank" rel="noopener">Code</a></header>
+<div class="zb-hero"><span class="zb-tag zb-peach">Investing</span><h1>Which stocks beat the S&amp;P&nbsp;500?</h1><p class="zb-lede">Pick a period. See which of today's members returned more than the index, and in how many years they did it. Dividends and splits are included.</p><p id="asof" class="asof">Loading data…</p></div>
+<div class="page">
 
   <aside class="caveats" aria-label="Important caveats">
     <p><strong>Survivorship bias.</strong> Only today's members are included. Companies removed from the index, often because they did badly, are missing. That flatters these results.</p>
@@ -112,6 +112,8 @@
   <footer>
     <p>Prices: Yahoo Finance adjusted closes, collected with yfinance. Member list: adapted from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_S%26P_500_companies">List of S&amp;P 500 companies</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices LLC, which has no connection with this project.</p>
   </footer>
+</div>
+<div class="zb-foot"><a href="/#projects">See all projects</a><a href="mailto:zchrybkr@gmail.com">Email me</a></div>
 
   <script src="calc.js"></script>
   <script src="app.js"></script>
