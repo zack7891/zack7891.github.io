@@ -1,0 +1,52 @@
+name: Update S&P 500 demo data
+
+on:
+  schedule:
+    # Weekdays after the US close
+    - cron: "52 22 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      accept_changes:
+        description: "Skip the comparison with the last good files (use only after checking why it failed)"
+        type: boolean
+        default: false
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/sp500-data.yml"
+      - "tools/sp500/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sp500-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r tools/sp500/requirements.txt
+      - name: Download and validate prices
+        env:
+          SP500_DATA_DIR: demos/sp500/data
+          ACCEPT_CHANGES: ${{ inputs.accept_changes && '--accept-changes' || '' }}
+        run: python tools/sp500/scripts/fetch_data.py $ACCEPT_CHANGES
+      - name: Commit new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898269+github-actions[bot]@users.noreply.github.com"
+          git add demos/sp500/data
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          git commit -m "Update S&P 500 demo data"
+          for attempt in 1 2 3; do
+            git pull --rebase origin master && git push origin HEAD:master && exit 0
+            sleep 5
+          done
+          exit 1
