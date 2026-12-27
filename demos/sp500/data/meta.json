@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "data_as_of": "2026-12-24",
-  "generated_at": "2026-12-27T07:37:49+00:00",
+  "generated_at": "2026-12-27T07:41:51+00:00",
   "benchmark": {
     "ticker": "^SP500TR",
     "label": "S&P 500 Total Return index (^SP500TR)",
