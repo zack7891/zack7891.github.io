@@ -20,7 +20,7 @@
     b.addEventListener("click", () => { root.classList.toggle(cls); paint(); });
     paint(); bar.appendChild(b);
   }
-  if (code.length) add("nb-hide-code", "Hide code", "Show code", false);
+  if (code.length) add("nb-hide-code", "Hide code", "Show code", !!window.NB_HIDE_CODE);
   if (outputs.length) add("nb-hide-setup", "Hide setup messages", "Show setup messages", true);
   if (bar.children.length) main.before(bar);
 })();
