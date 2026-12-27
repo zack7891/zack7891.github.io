@@ -30,9 +30,12 @@ textarea{resize:vertical;display:block}
 .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .acts button,.acts a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;background:#f1f3f1;color:inherit;font-size:.95rem;font-weight:500;text-decoration:none}
 .leg{grid-column:2;margin-top:10px!important;font-size:.9rem!important}
-.pin{display:grid;place-content:center;width:34px!important;height:34px!important;border-radius:50%;border:3px solid #fff;background:var(--c);color:#fff;font:600 14px Instrument,sans-serif;box-shadow:0 3px 10px rgba(12,21,18,.4)}
-.pin.draft{background:#0c1512;animation:pulse 1.4s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(12,21,18,.14)}}
+.pin{position:relative;width:44px;height:80px;transform-origin:50% 86%;transition:transform .2s;filter:drop-shadow(0 3px 4px rgba(12,21,18,.4))}
+.pin:hover{transform:rotate(-6deg)}
+.pin svg{display:block;width:44px;height:80px}.pin .wood{fill:#e9bd80;stroke:#7a4d1c;stroke-width:1.5;stroke-linejoin:round}.pin .wood.b{fill:#d9a562}.pin .wire{fill:none;stroke:#59636a;stroke-width:2.5;stroke-linecap:round}.pin .tag{fill:var(--c);stroke:#fff;stroke-width:2.5}
+.pin b{position:absolute;left:0;right:0;top:21px;height:28px;display:grid;place-content:center;color:#fff;font:600 15px Instrument,sans-serif}
+.pin.draft{animation:sway 1.4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
 .leaflet-container{font:inherit}.leaflet-control-attribution{font-size:12px;border-radius:10px 0 0 0;padding:3px 14px 3px 8px!important}.leaflet-popup-content{font-size:16px;margin:14px 18px}.leaflet-popup-content-wrapper{border-radius:16px}
 .toast{position:fixed;z-index:2000;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;max-width:calc(100% - 32px);padding:10px 12px 10px 22px;border-radius:99px;background:#0c1512;color:#fff;box-shadow:0 10px 34px rgba(12,21,18,.35)}
 @media(max-width:940px){
@@ -40,4 +43,4 @@ textarea{resize:vertical;display:block}
   .map-box{position:relative;top:0;border-radius:24px}#map{height:46vh;min-height:300px}
 }
 @media(max-width:480px){.card{padding:20px 18px;border-radius:24px}.row:not(.end){flex-wrap:wrap}.row:not(.end) button{flex:1}.row:not(.end) input{flex-basis:100%}.two{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.pin.draft{animation:none}}
+@media(prefers-reduced-motion:reduce){.pin,.pin:hover{transform:none;transition:none}.pin.draft{animation:none}}
