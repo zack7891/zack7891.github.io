@@ -17,4 +17,4 @@ body.jp-Notebook [data-mime-type="application/vnd.jupyter.stderr"]{background:#f
 .nb-hide-setup .nb-setup,.nb-hide-code .nb-code{display:none!important}
 @media(max-width:700px){body.jp-Notebook>main,body>.main-container{padding:18px 14px!important;border-radius:20px}.jp-InputPrompt,.jp-OutputPrompt{display:none!important}}
 .main-container .code-folding-btn:not(.dropdown-toggle){display:none}
-.main-container .pagedtable td{overflow-wrap:anywhere}
+@media(max-width:700px){.main-container .pagedtable td{overflow-wrap:anywhere}}
