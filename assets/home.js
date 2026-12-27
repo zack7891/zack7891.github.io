@@ -22,11 +22,63 @@
     seen.forEach((s) => covered[s.isIntersecting ? "add" : "delete"](s.target));
     document.querySelector(".float").classList.toggle("off", covered.size > 0);
   });
-  [$("contact"), document.querySelector(".pick")].forEach((el) => aside.observe(el));
+  [$("contact"), $("deck"), document.querySelector(".pick")].forEach((el) => aside.observe(el));
 
-  // Roles
+  // Project picker: tap a tile, swipe, or use the arrows. It moves by itself until someone takes over.
+  const deck = $("deck"), stage = $("tiles"), tiles = [...stage.children], size = tiles.length;
+  let at = 0, dragged = false, timer = null;
+  function turn(to) {
+    at = (to + size) % size;
+    tiles.forEach((t, i) => {
+      let off = (i - at + size) % size;
+      if (off > size / 2) off -= size;
+      const away = Math.abs(off);
+      t.style.setProperty("--o", off); t.style.setProperty("--a", Math.min(away, 4)); t.style.setProperty("--v", away > 2 ? 0 : 1);
+      t.style.pointerEvents = away > 2 ? "none" : ""; t.tabIndex = off ? -1 : 0;
+      t.setAttribute("aria-hidden", String(off !== 0));
+      if (away < 4) t.firstElementChild.loading = "eager";
+    });
+    const now = tiles[at], open = $("deck-open");
+    $("deck-t").textContent = now.dataset.t; $("deck-tag").textContent = now.dataset.tag;
+    open.textContent = now.dataset.go; open.href = now.href; open.target = now.target; open.rel = now.rel;
+  }
+  function take(to) {
+    clearInterval(timer);
+    document.querySelector(".deck-name").setAttribute("aria-live", "polite");
+    turn(to);
+  }
+  $("deck-prev").addEventListener("click", () => take(at - 1));
+  $("deck-next").addEventListener("click", () => take(at + 1));
+  deck.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") take(at - 1); else if (e.key === "ArrowRight") take(at + 1);
+  });
+  stage.addEventListener("dragstart", (e) => e.preventDefault());
+  stage.addEventListener("pointerdown", (e) => {
+    const x = e.clientX;
+    dragged = false; clearInterval(timer);
+    const end = (up) => {
+      removeEventListener("pointerup", end); removeEventListener("pointercancel", end); stage.classList.remove("drag");
+      const by = up.clientX - x;
+      if (up.type === "pointerup" && Math.abs(by) > 30) { dragged = true; take(at + (by < 0 ? 1 : -1)); }
+    };
+    stage.classList.add("drag"); addEventListener("pointerup", end); addEventListener("pointercancel", end);
+  });
+  stage.addEventListener("click", (e) => {
+    const t = e.target.closest(".tile");
+    if (dragged) { dragged = false; e.preventDefault(); return; }
+    if (t && t !== tiles[at]) { e.preventDefault(); take(tiles.indexOf(t)); }
+  });
+  ["pointerenter", "focusin"].forEach((n) => deck.addEventListener(n, () => clearInterval(timer)));
+  turn(0);
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    timer = setInterval(() => { if (!document.hidden && scrollY < innerHeight / 2) turn(at + 1); }, 3500);
+  }
+
+  // Roles: change the line and bring up a matching project
   const roles = [...document.querySelectorAll(".roles button")];
-  roles.forEach((b) => b.addEventListener("click", () => { press(roles, b); $("line").innerHTML = b.dataset.line; }));
+  roles.forEach((b) => b.addEventListener("click", () => {
+    press(roles, b); $("line").innerHTML = b.dataset.line; take(Number(b.dataset.tile));
+  }));
 
   // Projects: the first seven until asked for more, or everything matching a filter
   const cards = [...$("grid").children], filters = [...document.querySelectorAll(".filters button")], more = $("more");
@@ -47,32 +99,8 @@
     setTimeout(() => { $("copy").textContent = "Copy email"; }, 2500);
   });
 
-  // Hero histogram and project figure, from the file the weekday data job writes
+  // Figure on the stock project card, from the file the weekday data job writes
   fetch("/demos/sp500/data/summary.json").then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => {
-    const top = Math.max(...d.bins), last = d.bins.length - 1, bars = $("bars"), cap = $("cap");
-    const rest = `<span>Only <b>${d.beat} of ${d.stocks}</b> S&amp;P 500 stocks beat the index over ${d.years} years. <a href="/demos/sp500/">See which ones</a></span>`;
-    cap.innerHTML = rest;
-    bars.innerHTML = d.bins.map((n, i) =>
-      `<i class="${d.low + i >= 0 ? "up" : ""}" style="--n:${i};--h:${n ? Math.max(2, n / top * 100) : 0}%"></i>`).join("");
-    let on = null;
-    function pick(x) {
-      const box = bars.getBoundingClientRect();
-      const i = Math.min(last, Math.max(0, Math.floor((x - box.left) / box.width * d.bins.length)));
-      if (on) on.classList.remove("on");
-      on = bars.children[i]; on.classList.add("on");
-      const low = d.low + i, up = low >= 0, a = up ? low : -low - 1, b = a + 1;
-      const range = i === 0 ? `${a} points or more` : i === last ? `${a} points or more` : `${a} to ${b} points`;
-      const n = d.bins[i];
-      cap.innerHTML = `<span><b>${n}</b> ${n === 1 ? "stock" : "stocks"} ${up ? "beat" : "trailed"} the index by <b>${range}</b> a year</span>`;
-    }
-    bars.addEventListener("pointermove", (e) => pick(e.clientX));
-    bars.addEventListener("pointerdown", (e) => pick(e.clientX));
-    bars.addEventListener("pointerleave", (e) => {
-      if (e.pointerType !== "mouse") return;
-      if (on) on.classList.remove("on");
-      on = null; cap.innerHTML = rest;
-    });
-    $("chart").hidden = false;
     $("stat-n").textContent = `${d.beat} of ${d.stocks}`;
     $("stat-t").textContent = `stocks beat the index over ${d.years} years, as of ${new Date(d.to + "T12:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}`;
     $("meter").style.width = d.beat / d.stocks * 100 + "%";

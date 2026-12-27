@@ -8,7 +8,7 @@
   <title>Zachary Baker | Accounting &amp; Data Analysis</title>
   <link rel="icon" href="/assets/z.svg" type="image/svg+xml">
   <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/home.css?v=3">
+  <link rel="stylesheet" href="/assets/home.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -24,14 +24,18 @@
       <div class="intro">
         <p class="hi"><span aria-hidden="true">👋</span> Hello there</p>
         <h1><span>I'm</span> Zachary Baker</h1>
-        <div class="roles" role="group" aria-label="What I do"><button type="button" class="peach" aria-pressed="false" aria-label="Accounting" data-line="I trace payments, purchases and records until <b>they add up</b>."><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h9l3 3v13H4zM7 9h6M7 12h6M7 6h3"/></svg><span><span>Accounting</span></span></button><button type="button" class="lav" aria-pressed="true" aria-label="Data Analysis" data-line="I turn complex records into <b>useful decisions</b>."><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V10M8 17V4M13 17v-9M18 17v-5"/></svg><span><span>Data Analysis</span></span></button><button type="button" class="mint" aria-pressed="false" aria-label="GIS Mapping" data-line="I put crime and geographic patterns <b>on the map</b>."><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.6 6-10A6 6 0 0 0 4 8c0 4.4 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg><span><span>GIS Mapping</span></span></button></div>
+        <div class="roles" role="group" aria-label="What I do"><button type="button" class="peach" aria-pressed="false" aria-label="Accounting" data-line="I trace payments, purchases and records until <b>they add up</b>." data-tile="1"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h9l3 3v13H4zM7 9h6M7 12h6M7 6h3"/></svg><span><span>Accounting</span></span></button><button type="button" class="lav" aria-pressed="true" aria-label="Data Analysis" data-line="I turn complex records into <b>useful decisions</b>." data-tile="0"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V10M8 17V4M13 17v-9M18 17v-5"/></svg><span><span>Data Analysis</span></span></button><button type="button" class="mint" aria-pressed="false" aria-label="GIS Mapping" data-line="I put crime and geographic patterns <b>on the map</b>." data-tile="2"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.6 6-10A6 6 0 0 0 4 8c0 4.4 6 10 6 10Z"/><circle cx="10" cy="8" r="2"/></svg><span><span>GIS Mapping</span></span></button></div>
         <p class="line" id="line" aria-live="polite">I turn complex records into <b>useful decisions</b>.</p>
-        <a class="cta" href="#projects">See my projects</a>
       </div>
-      <figure class="chart" id="chart" hidden>
-        <figcaption id="cap"></figcaption>
-        <div class="bars" id="bars" aria-hidden="true"></div>
-      </figure>
+      <div class="deck" id="deck" role="group" aria-roledescription="carousel" aria-label="Pick a project">
+        <div class="tiles" id="tiles"><a class="tile" href="/demos/sp500/" data-t="Which stocks beat the S&amp;P&nbsp;500?" data-tag="Investing" data-go="Open live demo"><img src="/assets/tiles/stocks.webp" width="1040" height="680" alt="Which stocks beat the S&amp;P&nbsp;500?" draggable="false"></a><a class="tile" href="https://zack7891.github.io/FEC_Analysis/" target="_blank" rel="noopener" data-t="Federal Election Contributions" data-tag="Financial data" data-go="View the analysis"><img src="/assets/tiles/fec.webp" width="1040" height="680" alt="Federal Election Contributions" draggable="false"></a><a class="tile" href="/Pages/gis.html" data-t="ArcGIS Mapping Portfolio" data-tag="Geospatial" data-go="View the maps"><img src="/assets/tiles/maps.webp" width="1040" height="680" alt="ArcGIS Mapping Portfolio" draggable="false" loading=lazy></a><a class="tile" href="https://zack7891.github.io/ForestFires-Visual-Analysis/" target="_blank" rel="noopener" data-t="Brazil Forest Fires" data-tag="Environment" data-go="View the analysis"><img src="/assets/tiles/fires.webp" width="1040" height="680" alt="Brazil Forest Fires" draggable="false" loading=lazy></a><a class="tile" href="/demos/news/" data-t="News Reader" data-tag="App" data-go="Open live demo"><img src="/assets/tiles/news.webp" width="1040" height="680" alt="News Reader" draggable="false" loading=lazy></a><a class="tile" href="/demos/housing/" data-t="Housing Price Analysis" data-tag="Economics" data-go="Open live demo"><img src="/assets/tiles/housing.webp" width="1040" height="680" alt="Housing Price Analysis" draggable="false" loading=lazy></a><a class="tile" href="/demos/python/" data-t="Python Data Science" data-tag="Data science" data-go="Open live demo"><img src="/assets/tiles/python.webp" width="1040" height="680" alt="Python Data Science" draggable="false" loading=lazy></a><a class="tile" href="/demos/text-mining/" data-t="Text Mining and Shiny App" data-tag="Data science" data-go="Open live demo"><img src="/assets/tiles/text.webp" width="1040" height="680" alt="Text Mining and Shiny App" draggable="false" loading=lazy></a><a class="tile" href="/demos/beehive/" data-t="Beehive Sensor Analysis" data-tag="Environment" data-go="Open live demo"><img src="/assets/tiles/beehive.webp" width="1040" height="680" alt="Beehive Sensor Analysis" draggable="false" loading=lazy></a><a class="tile" href="/demos/urban-journey/" data-t="Urban Journey" data-tag="Website" data-go="Open live demo"><img src="/assets/tiles/urban.webp" width="1040" height="680" alt="Urban Journey" draggable="false"></a></div>
+        <p class="deck-name"><span class="tag" id="deck-tag">Investing</span><strong id="deck-t">Which stocks beat the S&amp;P&nbsp;500?</strong></p>
+        <div class="deck-go">
+          <button type="button" class="round" id="deck-prev" aria-label="Previous project">←</button>
+          <a class="cta" id="deck-open" href="/demos/sp500/">Open live demo</a>
+          <button type="button" class="round" id="deck-next" aria-label="Next project">→</button>
+        </div>
+      </div>
     </section>
 
     <section class="grey" id="projects">
@@ -122,6 +126,6 @@
     <small>© 2026</small>
   </footer>
   <a class="float" href="mailto:zchrybkr@gmail.com" aria-label="Email me"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 7 9 7 9-7"/></svg></a>
-  <script src="/assets/home.js?v=3"></script>
+  <script src="/assets/home.js?v=4"></script>
 </body>
 </html>
