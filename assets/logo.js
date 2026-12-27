@@ -33,3 +33,51 @@
     on(); clearTimeout(timer); timer = setTimeout(off, 4000);
   }, { passive: true });
 })();
+
+/* Buttons: a soft spot of shade follows the mouse or finger. It uses the button's own text color,
+   so it darkens light buttons and lightens dark ones. Disabled buttons are left alone. */
+(function () {
+  "use strict";
+  const BUTTONS = "button, .cta, .pill, .float, .links a, .pick-foot a, #nav a, .zb-nav a, .zb-code, .zb-foot a, [role=tab], input[type=submit], a[style*='border-radius:99px']";
+  if (!window.CSS || !CSS.supports("color", "color-mix(in srgb, red 50%, transparent)")) return;
+  try { CSS.registerProperty({ name: "--shade", syntax: "<number>", inherits: false, initialValue: "0" }); } catch (e) { /* already registered */ }
+  const style = document.createElement("style");
+  const tint = (part) => `color-mix(in srgb,currentColor calc(var(--shade)*${part}%),transparent)`;
+  style.textContent = `.tracked.tracked.tracked.tracked{background-image:radial-gradient(circle var(--tr) at var(--tx) var(--ty),${tint(100)} 0,${tint(72)} 38%,transparent 100%)!important;background-repeat:no-repeat!important}`;
+  document.head.appendChild(style);
+
+  let now = null, timer;
+  function fade(el, to, ms) {
+    const from = getComputedStyle(el).getPropertyValue("--shade") || 0;
+    if (el.shading) el.shading.cancel();
+    el.style.setProperty("--shade", to);
+    el.shading = el.animate([{ "--shade": from }, { "--shade": to }], ms);
+    return el.shading;
+  }
+  function leave() {
+    if (!now) return;
+    const el = now; now = null;
+    fade(el, 0, 350).onfinish = () => { if (el !== now) el.classList.remove("tracked"); };
+  }
+  function track(target, x, y) {
+    const el = target && target.closest ? target.closest(BUTTONS) : null;
+    if (!el || el.disabled || el.getAttribute("aria-disabled") === "true") { leave(); return; }
+    const box = el.getBoundingClientRect();
+    el.style.setProperty("--tx", x - box.left + "px");
+    el.style.setProperty("--ty", y - box.top + "px");
+    if (el === now) return;
+    leave(); now = el;
+    el.style.setProperty("--tr", Math.max(34, Math.min(95, box.width * 0.5)) + "px");
+    el.classList.add("tracked");
+    fade(el, 0.3, 180);
+  }
+  document.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") track(e.target, e.clientX, e.clientY); }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", leave);
+  const touch = (e) => {
+    const t = e.touches[0];
+    clearTimeout(timer); track(document.elementFromPoint(t.clientX, t.clientY), t.clientX, t.clientY);
+  };
+  document.addEventListener("touchstart", touch, { passive: true });
+  document.addEventListener("touchmove", touch, { passive: true });
+  ["touchend", "touchcancel"].forEach((n) => document.addEventListener(n, () => { clearTimeout(timer); timer = setTimeout(leave, 350); }, { passive: true }));
+})();
