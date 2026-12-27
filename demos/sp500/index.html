@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which S&amp;P 500 stocks beat the S&amp;P 500?</title>
+  <meta name="description" content="See which current S&amp;P 500 members beat the index, and how consistently, over a period you choose.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Which S&amp;P 500 stocks beat the S&amp;P 500?</h1>
+    <p class="intro">Pick a period. See which of today's members returned more than the index, and in how many years they did it. Dividends and splits are included.</p>
+    <p id="asof" class="asof">Loading data…</p>
+  </header>
+
+  <aside class="caveats" aria-label="Important caveats">
+    <p><strong>Survivorship bias.</strong> Only today's members are included. Companies removed from the index, often because they did badly, are missing. That flatters these results.</p>
+    <p>Past returns do not predict future returns. Not investment advice. No taxes, trading costs, or fees are modelled.</p>
+  </aside>
+
+  <main>
+    <section id="message" class="message" role="status" hidden></section>
+
+    <div id="app" hidden>
+      <form id="controls" class="controls" aria-label="Filters">
+        <fieldset class="presets">
+          <legend>Period</legend>
+          <button type="button" data-preset="YTD">YTD</button>
+          <button type="button" data-preset="1">1Y</button>
+          <button type="button" data-preset="3">3Y</button>
+          <button type="button" data-preset="5">5Y</button>
+          <button type="button" data-preset="10">10Y</button>
+        </fieldset>
+        <label>Start <input type="date" id="start" required></label>
+        <label>End <input type="date" id="end" required></label>
+        <label>Count wins by
+          <select id="mode">
+            <option value="calendar">Calendar years</option>
+            <option value="rolling">Rolling 12 months</option>
+          </select>
+        </label>
+        <label>Beat the index in at least
+          <span class="unit"><input type="number" id="threshold" min="0" max="100" step="5" value="60" inputmode="numeric"> %</span>
+        </label>
+        <label>Minimum history
+          <select id="history">
+            <option value="full">Whole period</option>
+            <option value="5">5 years</option>
+            <option value="3">3 years</option>
+            <option value="1">1 year</option>
+          </select>
+        </label>
+        <label>Sector <select id="sector"><option value="">All sectors</option></select></label>
+        <label>Sort by
+          <select id="sort">
+            <option value="hitRate">Hit rate</option>
+            <option value="excess">Excess return</option>
+            <option value="ticker">Ticker</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="passing" checked> Only stocks that pass</label>
+        <label class="check"><input type="checkbox" id="risk"> Show risk columns</label>
+      </form>
+
+      <section class="summary" aria-live="polite">
+        <p id="headline" class="headline"></p>
+        <p id="context"></p>
+        <p id="warning" class="warning" hidden></p>
+      </section>
+
+      <div class="table-bar">
+        <p id="rowcount"></p>
+        <button type="button" id="export">Export CSV</button>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Results table, scrolls sideways">
+        <table id="results"><thead></thead><tbody></tbody></table>
+      </div>
+      <p id="excluded" class="note"></p>
+    </div>
+
+    <details class="method">
+      <summary>How the numbers are worked out</summary>
+      <ul>
+        <li><strong>Hit rate</strong> is the share of periods in which the stock's total return beat the index's. Only full calendar years inside your period count. Rolling windows are 12 months long and start one month apart, so they overlap and are not independent evidence.</li>
+        <li><strong>Excess return</strong> is (1 + stock return) / (1 + index return) - 1: how much more money you would have ended with than in the index. It is not the simple gap between the two returns. Excess CAGR uses the same formula on the yearly rates.</li>
+        <li><strong>CAGR</strong> is the average yearly growth rate. It is left blank for periods under a year.</li>
+        <li><strong>Prices are month-end.</strong> Dates you type move back to the latest month-end on or before them. The newest row is month to date.</li>
+        <li><strong>Shorter histories.</strong> If you allow stocks with less history, each is compared with the index over its own dates only, and the table shows its start month.</li>
+        <li><strong>Risk</strong> needs at least 12 full months. Volatility and beta use monthly returns. Max drawdown uses month-end prices, so it misses falls that recovered within a month. "More risk" means the stock beat the index with higher volatility or a deeper drawdown.</li>
+        <li><strong>Look-ahead.</strong> The list is today's membership applied to the past. An investor back then could not have known it.</li>
+      </ul>
+    </details>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="detail-head">
+      <div><h2 id="detail-title"></h2><p id="detail-sub"></p></div>
+      <button type="button" id="close">Close</button>
+    </div>
+    <h3>Excess return over the index, by year</h3>
+    <div id="bars" class="chart"></div>
+    <p id="bars-note" class="note"></p>
+    <h3 id="growth-title">Growth of $1</h3>
+    <div id="legend" class="legend"></div>
+    <div id="growth" class="chart"></div>
+    <details><summary>Yearly figures as a table</summary><div class="table-wrap"><table id="yearly"></table></div></details>
+  </dialog>
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <footer>
+    <p>Prices: Yahoo Finance adjusted closes, collected with yfinance. Member list: adapted from Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_S%26P_500_companies">List of S&amp;P 500 companies</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices LLC, which has no connection with this project.</p>
+  </footer>
+
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
