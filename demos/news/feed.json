@@ -3,254 +3,294 @@
  "tabs": {
   "headlines": [
    {
-    "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-    "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+    "title": "British couple in Iran sign letter appealing for help",
+    "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T06:26:54+00:00",
-    "summary": "A first look at what is dominating Monday's front page headlines.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b99b/live/67420df0-0253-11f2-83aa-1be806eb3ef7.jpg"
+    "published": "2026-12-28T18:24:06+00:00",
+    "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df05/live/89b9de10-6a7a-11f1-8e56-530bbb41ec43.jpg"
    },
    {
-    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T05:25:21+00:00",
-    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
+    "published": "2026-12-28T18:15:46+00:00",
+    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
    },
    {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "title": "Macron and UN say US strikes on Cuba violated international law",
+    "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T04:52:41+00:00",
-    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+    "published": "2026-12-28T17:05:14+00:00",
+    "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d7/live/fd69eec0-02de-11f2-93fb-ad5532332e86.jpg"
    },
    {
-    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-    "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+    "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+    "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T04:29:56+00:00",
-    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg"
+    "published": "2026-12-28T16:53:59+00:00",
+    "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "What we know so far about US attack on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:36:02+00:00",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "Horner in the running to be Ferrari team boss",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:25:32+00:00",
+    "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg"
+   },
+   {
+    "title": "Anderson through but Self's dream run ends",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:22:33+00:00",
+    "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fa3/live/59191e00-02d3-11f2-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:21:26+00:00",
+    "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+   },
+   {
+    "title": "Brilliant Bedingham leaves England needing history",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:06:35+00:00",
+    "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/932d/live/c997eaa0-02d6-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "Paul considering retirement after defeat by Doumbe",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T16:05:27+00:00",
+    "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c76f/live/3eb41480-02d7-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "Sunderland great Kerr dies aged 79",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T15:41:22+00:00",
+    "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
    },
    {
     "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
     "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T03:49:15+00:00",
+    "published": "2026-12-28T14:56:00+00:00",
     "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7fc/live/a4a1aa40-fdf1-11f1-857b-116d6e26972c.jpg"
    },
    {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T03:37:58+00:00",
-    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+    "published": "2026-12-28T14:16:14+00:00",
+    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg"
    },
    {
-    "title": "Colder air to return to UK this week with chances for snow",
-    "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+    "title": "Man in court accused of Christmas Day murder",
+    "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T03:12:53+00:00",
-    "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf8/live/988bdaa0-01d9-11f2-b488-ff1f5519e1dd.jpg"
+    "published": "2026-12-28T13:59:20+00:00",
+    "summary": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/511c/live/75781600-02bf-11f2-8f7a-674c63c71558.jpg"
    },
    {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "title": "Man accused of teen's murder appears in court",
+    "link": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T03:10:33+00:00",
-    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+    "published": "2026-12-28T12:02:11+00:00",
+    "summary": "Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d54/live/5b64a230-02b3-11f2-8f7a-674c63c71558.jpg"
    },
    {
-    "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "source": "NPR",
+    "published": "2026-12-28T11:42:44-05:00",
+    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "image": null
+   },
+   {
+    "title": "The athlete who made history 11 seconds too late",
+    "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T11:14:28+00:00",
+    "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg"
+   },
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-28T10:58:53+00:00",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+   },
+   {
+    "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
     "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T02:36:18+00:00",
+    "published": "2026-12-28T10:02:37+00:00",
     "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg"
    },
    {
-    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
     "source": "NPR",
-    "published": "2026-12-28T01:31:56-05:00",
-    "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+    "published": "2026-12-28T10:00:24-05:00",
+    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
     "image": null
    },
    {
-    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-    "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-28T01:13:42+00:00",
-    "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-28T01:01:56+00:00",
-    "summary": "How much attention did you pay to what happened in the world over the last three months of 2026.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/371c/live/9635aa40-ff97-11f1-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "You don't need a receipt - your rights to return Christmas presents",
+    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
     "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-28T00:45:30+00:00",
+    "published": "2026-12-28T09:25:52+00:00",
     "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
    },
    {
-    "title": "Who has made Troy's Premier League team of the week?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-27T23:56:04+00:00",
-    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+    "published": "2026-12-28T09:09:15+00:00",
+    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
    },
    {
-    "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+    "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+    "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-27T23:45:03+00:00",
-    "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg"
+    "published": "2026-12-28T07:33:01+00:00",
+    "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"
    },
    {
-    "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T23:21:56+00:00",
-    "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T23:05:52+00:00",
-    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
-   },
-   {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T22:37:54+00:00",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
-   },
-   {
-    "title": "Trump says he plans to ban US cash transfers to Somalia",
-    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T21:44:15+00:00",
-    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b120/live/497e2630-0250-11f2-b462-6bbda1ac84cb.jpg"
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "NPR",
+    "published": "2026-12-28T07:24:34-05:00",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "image": null
    },
    {
     "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
     "link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-27T21:34:36+00:00",
+    "published": "2026-12-28T07:20:50+00:00",
     "summary": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d615/live/3b8abc00-2ea7-11f1-aa0c-dd9a23733a84.jpg"
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7a/live/5eb2b330-029c-11f2-918b-25258123ae45.jpg"
    },
    {
-    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-27T21:11:37+00:00",
-    "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg"
+    "published": "2026-12-28T07:15:27+00:00",
+    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
    },
    {
-    "title": "Tigers ransack Bath to storm back to top of Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T20:27:08+00:00",
-    "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg"
-   },
-   {
-    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T19:07:14+00:00",
-    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T18:22:24+00:00",
-    "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg"
-   },
-   {
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T17:51:10+00:00",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-   },
-   {
-    "title": "South Africa apology after Markram's bat hits fan",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-27T17:50:43+00:00",
-    "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg"
-   },
-   {
-    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
     "source": "NPR",
-    "published": "2026-12-27T16:12:10-05:00",
-    "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil...",
+    "published": "2026-12-28T06:48:20-05:00",
+    "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
     "image": null
    },
    {
-    "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
-    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+    "title": "I was love-bombed and stalked on Snapchat",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-27T15:45:04+00:00",
-    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png"
+    "published": "2026-12-28T06:18:58+00:00",
+    "summary": "Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ea7/live/a8357040-028f-11f2-8618-17d6bf156cc2.jpg"
    },
    {
-    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "title": "Remembering the actors, writers and artists we lost in 2026",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
     "source": "NPR",
-    "published": "2026-12-27T14:07:38-05:00",
-    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "published": "2026-12-28T06:00:00-05:00",
+    "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
     "image": null
    },
    {
-    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
     "source": "NPR",
-    "published": "2026-12-27T09:56:47-05:00",
-    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+    "published": "2026-12-28T05:00:00-05:00",
+    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
     "image": null
    }
   ],
   "us": [
    {
+    "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-28T18:31:32+00:00",
+    "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4b8/live/3046fca0-02c8-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-28T18:15:46+00:00",
+    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
+   },
+   {
+    "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+    "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-28T14:45:48+00:00",
+    "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a75e/live/d149ad70-02cb-11f2-b462-6bbda1ac84cb.jpg"
+   },
+   {
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
-    "published": "2026-12-28T04:52:41+00:00",
+    "published": "2026-12-28T08:29:23+00:00",
     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+   },
+   {
+    "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+    "source": "NPR National",
+    "published": "2026-12-28T05:00:00-05:00",
+    "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
+    "image": null
+   },
+   {
+    "title": "As many set their New Year's resolution, why Jan. 1 is such a catalyst for change",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6085435/as-many-set-their-new-years-resolution-why-jan-1-is-such-a-catalyst-for-change",
+    "source": "NPR National",
+    "published": "2026-12-28T04:49:28-05:00",
+    "summary": "NPR's Leila Fadel speaks with Katy Milkman, a behavioral scientist at University of Pennsylvania's Wharton School of Business, about the fresh-start effect.",
+    "image": null
    },
    {
     "title": "US northeast braces for another powerful winter storm",
@@ -381,22 +421,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88ef/live/c4bbcb50-0097-11f2-857b-116d6e26972c.jpg"
    },
    {
-    "title": "Faith leaders warn AI personhood would harm society",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-    "source": "NPR National",
-    "published": "2026-12-25T17:23:20-05:00",
-    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-    "image": null
-   },
-   {
-    "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-    "source": "NPR National",
-    "published": "2026-12-25T13:50:32-05:00",
-    "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
-    "image": null
-   },
-   {
     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
     "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
@@ -459,40 +483,112 @@
     "published": "2026-12-23T10:54:54+00:00",
     "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
-   },
-   {
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-23T09:57:01+00:00",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
-   },
-   {
-    "title": "In pictures: Clint Eastwood's life on screen and off",
-    "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-23T02:35:21+00:00",
-    "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg"
-   },
-   {
-    "title": "Laundry, shopping or hit the town - how New York parents are using a night of free childcare",
-    "link": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-22T00:48:32+00:00",
-    "summary": "New York City's Parks Department has offered parents four hours of free childcare at Parents' Night Out events.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ce4/live/5ab70040-fdd5-11f1-857b-116d6e26972c.jpg"
    }
   ],
   "world": [
    {
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T16:36:02+00:00",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+   },
+   {
+    "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+    "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T14:47:15+00:00",
+    "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "Why has the US launched an attack on Cuba?",
+    "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T14:19:07+00:00",
+    "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg"
+   },
+   {
+    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+    "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T12:07:00+00:00",
+    "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "source": "NPR World",
+    "published": "2026-12-28T11:42:44-05:00",
+    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "image": null
+   },
+   {
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T10:58:53+00:00",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+   },
+   {
+    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+    "source": "NPR World",
+    "published": "2026-12-28T10:00:24-05:00",
+    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "image": null
+   },
+   {
+    "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+    "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T09:35:35+00:00",
+    "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"
+   },
+   {
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
-    "published": "2026-12-28T04:52:41+00:00",
+    "published": "2026-12-28T08:29:23+00:00",
     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+   },
+   {
+    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+    "source": "NPR World",
+    "published": "2026-12-28T07:24:34-05:00",
+    "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+    "image": null
+   },
+   {
+    "title": "Japan executes man who stabbed 19 people in a care home",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-28T07:15:27+00:00",
+    "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
+   },
+   {
+    "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+    "source": "NPR World",
+    "published": "2026-12-28T04:49:18-05:00",
+    "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+    "image": null
+   },
+   {
+    "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+    "source": "NPR World",
+    "published": "2026-12-28T04:46:18-05:00",
+    "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+    "image": null
    },
    {
     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -501,6 +597,14 @@
     "published": "2026-12-28T03:37:58+00:00",
     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+   },
+   {
+    "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "source": "NPR World",
+    "published": "2026-12-28T03:20:42-05:00",
+    "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
+    "image": null
    },
    {
     "title": "Serbia's student-led movement declares victory in presidential election",
@@ -543,14 +647,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
    },
    {
-    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-27T19:07:14+00:00",
-    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
-   },
-   {
     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
@@ -565,14 +661,6 @@
     "published": "2026-12-27T17:01:16-05:00",
     "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
     "image": null
-   },
-   {
-    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-    "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-27T16:40:24+00:00",
-    "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
    },
    {
     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -615,22 +703,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
    },
    {
-    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-    "source": "NPR World",
-    "published": "2026-12-27T09:56:47-05:00",
-    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-    "image": null
-   },
-   {
-    "title": "Beirut flights to resume after street protests stopped air travel",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-27T09:18:03+00:00",
-    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
-   },
-   {
     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
@@ -647,86 +719,14 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
    },
    {
-    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-27T07:58:57+00:00",
-    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-    "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-    "source": "NPR World",
-    "published": "2026-12-27T05:00:00-05:00",
-    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
-    "image": null
-   },
-   {
-    "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-    "source": "NPR World",
-    "published": "2026-12-27T02:31:29-05:00",
-    "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-    "image": null
-   },
-   {
     "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
     "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "published": "2026-12-27T00:03:03+00:00",
     "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg"
-   },
-   {
-    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-    "source": "NPR World",
-    "published": "2026-12-26T23:25:20-05:00",
-    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-    "image": null
-   },
-   {
-    "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-    "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-26T23:06:43+00:00",
-    "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg"
-   },
-   {
-    "title": "Korean food is having a global moment - but is struggling at home",
-    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-26T23:05:52+00:00",
-    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-26T19:03:59+00:00",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg"
-   },
-   {
-    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-    "source": "NPR World",
-    "published": "2026-12-26T17:21:34-05:00",
-    "summary": "The UN names its first female Secretary-General — but only for two months.",
-    "image": null
-   },
-   {
-    "title": "Why are tensions high between the US and Cuba right now?",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-26T17:10:46+00:00",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
    }
   ]
  },
- "updated": "2026-12-28T06:44:17+00:00"
+ "updated": "2026-12-28T19:07:07+00:00"
 }
