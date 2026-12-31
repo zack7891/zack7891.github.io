@@ -3,11 +3,179 @@
  "tabs": {
   "headlines": [
    {
+    "title": "Dozens feared dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T09:29:00+00:00",
+    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+   },
+   {
+    "title": "Household energy bills forecast to fall in spring - but by just 1%",
+    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T09:21:59+00:00",
+    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg"
+   },
+   {
+    "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+    "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T09:00:18+00:00",
+    "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png"
+   },
+   {
+    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T08:54:54+00:00",
+    "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
+   },
+   {
+    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T08:35:33+00:00",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
+   },
+   {
+    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T08:16:11+00:00",
+    "summary": "Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "Bet365 boss gets £276m payout but profits fall",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T08:11:04+00:00",
+    "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg"
+   },
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T07:20:23+00:00",
+    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+   },
+   {
+    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T06:49:42+00:00",
+    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T06:32:41+00:00",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
+   },
+   {
+    "title": "Tribe could have lost some sight in right eye without Christmas operation",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T06:23:35+00:00",
+    "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg"
+   },
+   {
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T06:09:41+00:00",
+    "summary": "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg"
+   },
+   {
+    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+    "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T06:03:37+00:00",
+    "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg"
+   },
+   {
+    "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T04:15:32+00:00",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg"
+   },
+   {
+    "title": "The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'",
+    "link": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T03:00:20+00:00",
+    "summary": "The New Year Honours list dominates Thursday's papers, with Wallace & Gromit creator Nick Park on many front pages.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6db/live/f063a530-04c4-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T02:19:56+00:00",
+    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+    "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T02:10:25+00:00",
+    "summary": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+    "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T01:57:48+00:00",
+    "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c54/live/ec246910-fe1a-11f1-8a12-ff4890b186c7.jpg"
+   },
+   {
+    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T01:52:39+00:00",
+    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+   },
+   {
+    "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+    "link": "https://www.bbc.co.uk/news/videos/crpddqddle68o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T01:42:07+00:00",
+    "summary": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d48c/live/f0ed2160-feee-11f1-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "Can the food we eat boost our mood?",
+    "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T01:18:06+00:00",
+    "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg"
+   },
+   {
     "title": "A sliding doors moment - so will the real Liverpool now stand up?",
     "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "published": "2026-12-31T00:58:09+00:00",
-    "summary": "Tyrone Mings' red card helped Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over persistent flaws.",
+    "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg"
    },
    {
@@ -16,7 +184,7 @@
     "source": "BBC News",
     "published": "2026-12-31T00:10:50+00:00",
     "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg"
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg"
    },
    {
     "title": "Why Man Utd's January agenda hangs on Rashford's future",
@@ -55,24 +223,8 @@
     "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "published": "2026-12-30T23:56:58+00:00",
-    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
-   },
-   {
-    "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T23:55:49+00:00",
-    "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5233/live/54a57c00-049b-11f2-bf28-b3a75b3aadb0.jpg"
-   },
-   {
-    "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T23:45:38+00:00",
-    "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg"
    },
    {
     "title": "How does the UK honours system work?",
@@ -83,173 +235,21 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1eb/live/426ffe20-6662-11f1-b1db-af71d47507d6.jpg"
    },
    {
-    "title": "Mums who pushed for online safety changes get New Year Honours",
+    "title": "'I started a petition as a worried mum' - honours for social media campaigners",
     "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "published": "2026-12-30T22:32:39+00:00",
     "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e0/live/ce4c2f80-0479-11f2-83aa-1be806eb3ef7.jpg"
-   },
-   {
-    "title": "Rabbi who barricaded doors in synagogue attack honoured",
-    "link": "https://www.bbc.co.uk/news/articles/c9vggp5y64yzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T22:31:38+00:00",
-    "summary": "Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bca1/live/efb98a80-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-    "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T22:31:28+00:00",
-    "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png"
-   },
-   {
-    "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-    "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T22:30:39+00:00",
-    "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9de0/live/2be5d330-047a-11f2-922a-7dfd0ce134df.jpg"
-   },
-   {
-    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
-    "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T22:00:12+00:00",
-    "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg"
-   },
-   {
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T21:03:27+00:00",
-    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T20:19:05+00:00",
-    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg"
-   },
-   {
-    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T19:17:46+00:00",
-    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T18:49:24+00:00",
-    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Fifteen taken to hospital after tower block fire",
-    "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T18:40:02+00:00",
-    "summary": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6616/live/f757d540-0475-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-    "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T18:35:33+00:00",
-    "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/00bb1510-041d-11f2-a84e-25f0ef83c790.jpg"
-   },
-   {
-    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
-    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T18:33:47+00:00",
-    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg"
-   },
-   {
-    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T17:50:01+00:00",
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg"
-   },
-   {
-    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-    "source": "NPR",
-    "published": "2026-12-30T17:44:09-05:00",
-    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-    "image": null
-   },
-   {
-    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T16:27:31+00:00",
-    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T16:12:12+00:00",
-    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T15:35:16+00:00",
-    "summary": "The latest attacks have drawn condemnation from countries around the world.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Man charged with murder of his mother in south-east London",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T15:34:27+00:00",
-    "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-30T15:32:19+00:00",
-    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "California will ring in the New Year with heavy rain and snow",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-    "source": "NPR",
-    "published": "2026-12-30T14:57:31-05:00",
-    "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-    "image": null
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9ba/live/b96cfc90-047c-11f2-922a-7dfd0ce134df.jpg"
    }
   ],
   "us": [
    {
-    "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
-    "published": "2026-12-31T01:00:16+00:00",
-    "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+    "published": "2026-12-31T02:19:56+00:00",
+    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
    },
    {
@@ -487,12 +487,84 @@
   ],
   "world": [
    {
-    "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+    "title": "Dozens feared dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T09:29:00+00:00",
+    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+   },
+   {
+    "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T08:35:33+00:00",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg"
+   },
+   {
+    "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T08:27:19+00:00",
+    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
+   },
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T07:20:23+00:00",
+    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+   },
+   {
+    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T06:49:42+00:00",
+    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "Former Liberia vice-president ordered back to prison over drug charges",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T06:48:52+00:00",
+    "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png"
+   },
+   {
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T06:32:41+00:00",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
+   },
+   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
-    "published": "2026-12-31T01:00:16+00:00",
-    "summary": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+    "published": "2026-12-31T02:19:56+00:00",
+    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T01:52:39+00:00",
+    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+   },
+   {
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T01:16:09+00:00",
+    "summary": "The latest attacks have drawn condemnation from countries around the world.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
    },
    {
     "title": "The 'quiet' Indian films that made a mark in 2026",
@@ -501,14 +573,6 @@
     "published": "2026-12-30T23:17:53+00:00",
     "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
-   },
-   {
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T21:03:27+00:00",
-    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
    },
    {
     "title": "Watch: On the ground in Cuba after US strikes",
@@ -575,14 +639,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
    },
    {
-    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T15:35:16+00:00",
-    "summary": "The latest attacks have drawn condemnation from countries around the world.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
     "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
@@ -613,14 +669,6 @@
     "published": "2026-12-30T12:31:40-05:00",
     "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
     "image": null
-   },
-   {
-    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T11:56:25+00:00",
-    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg"
    },
    {
     "title": "Corsican crime figure shot dead in French Riviera",
@@ -677,56 +725,8 @@
     "published": "2026-12-30T07:46:19-05:00",
     "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
     "image": null
-   },
-   {
-    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-    "source": "NPR World",
-    "published": "2026-12-30T07:19:32-05:00",
-    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-    "image": null
-   },
-   {
-    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T07:09:20+00:00",
-    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
-   },
-   {
-    "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-    "source": "NPR World",
-    "published": "2026-12-30T07:02:58-05:00",
-    "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-    "image": null
-   },
-   {
-    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T06:10:02+00:00",
-    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "'The space mission that's kept me awake at night'",
-    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T06:05:25+00:00",
-    "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg"
-   },
-   {
-    "title": "Five moments that defined the U.S.-Cuba relationship",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-    "source": "NPR World",
-    "published": "2026-12-30T05:45:00-05:00",
-    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-    "image": null
    }
   ]
  },
- "updated": "2026-12-31T01:04:55+00:00"
+ "updated": "2026-12-31T09:29:51+00:00"
 }
