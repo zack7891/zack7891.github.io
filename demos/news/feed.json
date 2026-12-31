@@ -3,6 +3,102 @@
  "tabs": {
   "headlines": [
    {
+    "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+    "link": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T23:12:11+00:00",
+    "summary": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3199/live/46f41eb0-056b-11f2-86bc-5f84e64d2081.jpg"
+   },
+   {
+    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T22:01:34+00:00",
+    "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Child killer Mary Bell has died",
+    "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T21:54:34+00:00",
+    "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T21:46:27+00:00",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+   },
+   {
+    "title": "Murder arrest as Battersea stab victim named",
+    "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T21:08:31+00:00",
+    "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
+   },
+   {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T20:15:31+00:00",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "Everton to open talks with Espanyol striker Fernandez",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T20:03:49+00:00",
+    "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Black football pioneer Stacey dies aged 82",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T19:48:17+00:00",
+    "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
+   },
+   {
+    "title": "The men's footballers who could be on the move in January",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T19:07:30+00:00",
+    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
+   },
+   {
+    "title": "Teen dies and eight in hospital after Dudley car and bus crash",
+    "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T18:24:35+00:00",
+    "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c69/live/1f0e3810-051e-11f2-8926-5b8e201ee494.png"
+   },
+   {
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "source": "NPR",
+    "published": "2026-12-31T18:16:36-05:00",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "image": null
+   },
+   {
+    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T18:12:13+00:00",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
+   },
+   {
     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
@@ -11,12 +107,20 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
    },
    {
-    "title": "Teen dies and eight in hospital after Dudley car and bus crash",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "published": "2026-12-31T17:18:28+00:00",
-    "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c69/live/1f0e3810-051e-11f2-8926-5b8e201ee494.png"
+    "published": "2026-12-31T17:51:20+00:00",
+    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg"
+   },
+   {
+    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "source": "NPR",
+    "published": "2026-12-31T17:50:49-05:00",
+    "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+    "image": null
    },
    {
     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -25,14 +129,6 @@
     "published": "2026-12-31T17:09:13+00:00",
     "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
-   },
-   {
-    "title": "Everton aiming to have new owners by summer 2027",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T17:01:59+00:00",
-    "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg"
    },
    {
     "title": "Wildcats breed in England for first time in a century",
@@ -59,36 +155,20 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
    },
    {
+    "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "published": "2026-12-31T15:32:45+00:00",
+    "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
+   },
+   {
     "title": "Why has the US banned Chinese cars?",
     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "published": "2026-12-31T15:16:36+00:00",
     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
-   },
-   {
-    "title": "Google Maps waterfall joke got 'a bit out of hand'",
-    "link": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T15:08:20+00:00",
-    "summary": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/377b/live/f2e83a50-051e-11f2-8926-5b8e201ee494.jpg"
-   },
-   {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T14:55:56+00:00",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Farke signs new Leeds deal until 2029",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T13:59:50+00:00",
-    "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg"
    },
    {
     "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
@@ -131,28 +211,12 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c298/live/ba249fb0-046f-11f2-922a-7dfd0ce134df.png"
    },
    {
-    "title": "Who makes our pundits' Lions women XV?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T11:55:47+00:00",
-    "summary": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f641/live/f94ca230-043a-11f2-867a-3f6d23f2a099.png"
-   },
-   {
     "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
     "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "published": "2026-12-31T11:53:09+00:00",
     "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dad/live/07c2b780-050a-11f2-8c99-63d4bb1b0bbe.jpg"
-   },
-   {
-    "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-    "link": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T11:49:13+00:00",
-    "summary": "'Hostile activity' ruled out after HMS Glasgow warship flooded",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg"
    },
    {
     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -177,80 +241,56 @@
     "published": "2026-12-31T10:11:44+00:00",
     "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Maguire penalty award at Arsenal was incorrect - panel",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T10:02:13+00:00",
-    "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg"
-   },
-   {
-    "title": "Household energy bills forecast to fall in spring - but by just 1%",
-    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T09:21:59+00:00",
-    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg"
-   },
-   {
-    "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-    "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T09:00:18+00:00",
-    "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png"
-   },
-   {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T08:35:33+00:00",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
-   },
-   {
-    "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-    "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-    "source": "NPR",
-    "published": "2026-12-31T07:23:21-05:00",
-    "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-    "image": null
-   },
-   {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T07:20:23+00:00",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
-   },
-   {
-    "title": "Tribe could have lost some sight in right eye without Christmas operation",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-31T06:23:35+00:00",
-    "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg"
-   },
-   {
-    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-    "source": "NPR",
-    "published": "2026-12-31T06:13:35-05:00",
-    "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-    "image": null
    }
   ],
   "us": [
    {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-31T21:46:27+00:00",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+   },
+   {
     "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
     "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
-    "published": "2026-12-31T17:09:55+00:00",
-    "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting",
+    "published": "2026-12-31T21:13:59+00:00",
+    "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
+   },
+   {
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-31T21:12:28+00:00",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-31T19:11:20+00:00",
+    "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg"
+   },
+   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "published": "2026-12-31T18:59:27+00:00",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "source": "NPR National",
+    "published": "2026-12-31T18:16:36-05:00",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "image": null
    },
    {
     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
@@ -267,22 +307,6 @@
     "published": "2026-12-31T15:16:36+00:00",
     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
-   },
-   {
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-31T14:48:18+00:00",
-    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-31T08:35:33+00:00",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
    },
    {
     "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -373,14 +397,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg"
    },
    {
-    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-30T15:32:19+00:00",
-    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
     "title": "There's more rain and snow for California as major winter storm peaks",
     "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
     "source": "NPR National",
@@ -453,14 +469,6 @@
     "image": null
    },
    {
-    "title": "Texas landowners push back against the Trump administration's border wall plans",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-    "source": "NPR National",
-    "published": "2026-12-29T16:46:38-05:00",
-    "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-    "image": null
-   },
-   {
     "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
     "link": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
@@ -475,17 +483,65 @@
     "published": "2026-12-29T15:02:48+00:00",
     "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg"
-   },
-   {
-    "title": "US strike on Havana in maps and images",
-    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "published": "2026-12-29T13:34:52+00:00",
-    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg"
    }
   ],
   "world": [
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T23:26:28+00:00",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+   },
+   {
+    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T22:01:34+00:00",
+    "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T21:46:27+00:00",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+   },
+   {
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T21:12:28+00:00",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T21:09:02+00:00",
+    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
+   },
+   {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T20:15:31+00:00",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
+   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T18:59:27+00:00",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+   },
    {
     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
@@ -495,28 +551,28 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
    },
    {
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T17:51:20+00:00",
+    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg"
+   },
+   {
+    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "published": "2026-12-31T17:09:13+00:00",
+    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
+   },
+   {
     "title": "Why has the US banned Chinese cars?",
     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "published": "2026-12-31T15:16:36+00:00",
     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
-   },
-   {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-31T14:55:56+00:00",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-31T14:48:18+00:00",
-    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
    },
    {
     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -565,14 +621,6 @@
     "published": "2026-12-31T10:11:44+00:00",
     "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-31T08:35:33+00:00",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
    },
    {
     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
@@ -631,14 +679,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
    },
    {
-    "title": "The 'quiet' Indian films that made a mark in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T23:17:53+00:00",
-    "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png"
-   },
-   {
     "title": "Watch: On the ground in Cuba after US strikes",
     "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
@@ -685,48 +725,8 @@
     "published": "2026-12-30T17:22:24+00:00",
     "summary": "Local police released footage showing the vehicle inside the damaged store.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg"
-   },
-   {
-    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T16:27:31+00:00",
-    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-   },
-   {
-    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T16:12:12+00:00",
-    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T15:32:19+00:00",
-    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
-   },
-   {
-    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T13:02:34+00:00",
-    "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b20/live/31d21a70-047e-11f2-857b-116d6e26972c.png"
-   },
-   {
-    "title": "New Dune film to be released in China despite cancellation of premiere",
-    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "published": "2026-12-30T12:51:21+00:00",
-    "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
    }
   ]
  },
- "updated": "2026-12-31T17:55:54+00:00"
+ "updated": "2026-12-31T23:39:19+00:00"
 }
