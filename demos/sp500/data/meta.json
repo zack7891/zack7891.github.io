@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "data_as_of": "2026-12-30",
-  "generated_at": "2026-12-31T03:10:29+00:00",
+  "data_as_of": "2026-12-31",
+  "generated_at": "2027-01-01T03:20:47+00:00",
   "benchmark": {
     "ticker": "^SP500TR",
     "label": "S&P 500 Total Return index (^SP500TR)",
     "is_proxy": false
   },
-  "constituents_as_of": "2026-12-30",
+  "constituents_as_of": "2026-12-31",
   "first_month": "1988-01-29",
   "rows": 468,
   "constituents": 503,
